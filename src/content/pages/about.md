@@ -3,7 +3,7 @@ title: "About"
 description: "about me"
 ---
 
-I am Qicheng Gao, an undergraduate student in the Intelligent Science and Technology program ([Zhi Class](https://zhi-class.ai/)) at Peking University, expected to graduate in 2029. I am currently advised by [Prof. Baoquan Chen](https://baoquanchen.info/) at [VCL Lab](https://vcl.pku.edu.cn/). My research interests lie at the intersection of 3D reconstruction and embodied intelligence. I want to develop spatially grounded, actionable 3D representations that enable robots to better perceive, reason, and interact with the physical world.
+I am Qicheng Gao, an undergraduate student in the Intelligent Science and Technology program ([Zhi Class](https://zhi-class.ai/)) at Peking University, expected to graduate in 2029. My research interests lie at the intersection of 3D reconstruction and embodied intelligence. I want to develop spatially grounded, actionable 3D representations that enable robots to better perceive, reason, and interact with the physical world.
 
 ## Education
 
