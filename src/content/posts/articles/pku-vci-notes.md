@@ -6,7 +6,7 @@ tags:
   - Note
   - Study
 featured: false
-draft: false
+draft: true
 ---
 
 这里整理了我在北京大学 2026 年秋季学期《可视计算与交互概论》（VCI）课程中的笔记。
